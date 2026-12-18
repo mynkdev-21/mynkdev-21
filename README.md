@@ -239,7 +239,7 @@ A multi-game platform with real-time gameplay communication and wallet infrastru
 
 ## 🌐 Find Me on the Web
 
-\<p align="center">   \<a href="[https://mayankdeveloper.site](https://mayankdeveloper.site)">Surface Web Portfolio\</a> ·   \<a href="[https://amtechinfo.online](https://amtechinfo.online)">AmTech INFO\</a> ·   \<a href="[https://linkedin.com/in/mynk-dev](https://linkedin.com/in/mynk-dev)">LinkedIn\</a> \</p>
+<p align="center">   \<a href="[https://mayankdeveloper.site](https://mayankdeveloper.site)">Surface Web Portfolio\</a> ·   \<a href="[https://amtechinfo.online](https://amtechinfo.online)">AmTech INFO\</a> ·   \<a href="[https://linkedin.com/in/mynk-dev](https://linkedin.com/in/mynk-dev)">LinkedIn\</a> \</p>
 
 \<p align="center">   \<b>Tor Network Portfolio (.onion)\</b>\<br/>   \<code>[http://6udevaa27gm4iht4tq2z6y7bee76cqifswxvuiopedsrizu32rkogtqd.onion](http://6udevaa27gm4iht4tq2z6y7bee76cqifswxvuiopedsrizu32rkogtqd.onion)\</code>   \<br/>   \<sub>Accessible through Tor Browser.\</sub> \</p>
 
